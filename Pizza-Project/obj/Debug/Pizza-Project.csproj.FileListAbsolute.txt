@@ -1,0 +1,11 @@
+C:\Users\iRepair\Downloads\Pizza-Project\bin\Debug\Pizza-Project.exe.config
+C:\Users\iRepair\Downloads\Pizza-Project\bin\Debug\Pizza-Project.exe
+C:\Users\iRepair\Downloads\Pizza-Project\bin\Debug\Pizza-Project.pdb
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.csproj.AssemblyReference.cache
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza_Project.Form1.resources
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza_Project.Properties.Resources.resources
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.csproj.GenerateResource.cache
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.csproj.CoreCompileInputs.cache
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.exe
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.pdb
+C:\Users\iRepair\Downloads\Pizza-Project\obj\Debug\Pizza-Project.exe.config
